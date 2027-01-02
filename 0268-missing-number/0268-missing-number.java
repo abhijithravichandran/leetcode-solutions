@@ -3,8 +3,8 @@ class Solution {
         int n = nums.length; 
         int total = n*(n+1)/2;
 
-        for(int i = 0; i < n; i++){
-            total -= nums[i];
+        for(int cur: nums){
+            total -= cur; 
         }
 
         return total; 
